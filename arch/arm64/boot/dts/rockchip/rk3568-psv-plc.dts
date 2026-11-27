@@ -741,6 +741,7 @@
 &sdmmc0 {
 	/* front micro-SD */
 	supports-sd;
+	cap-sd-highspeed;
 	bus-width = <4>;
 	vmmc-supply = <&vcc3v3_ext>;
 	vqmmc-supply = <&vcc3v3_ext>;
